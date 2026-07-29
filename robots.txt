@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiuyouk.github.io/yingtaoyings/sitemap.xml
